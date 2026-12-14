@@ -1,59 +1,89 @@
-Step 1: Install Ollama (LLM Engine)
+SemantiVenue - Execution Steps (MERN + FastAPI version)
+=======================================================
+        React (client)  ->  Express + MongoDB (server)  ->  FastAPI (ai_service)  ->  AI pipeline (src) + Ollama
 
+        All commands below are for Command Prompt (cmd).
+        Open Command Prompt: press Windows key, type cmd, press Enter.
+
+
+Step 1: Install Ollama (LLM Engine)
+-------
         Go to the official Ollama website: https://ollama.com/download
         Download the Windows installer (OllamaSetup.exe).
         Run the installer and complete the installation.
-        After installation, open PowerShell or Command Prompt and verify Ollama is installed:
+        After installation, verify Ollama is installed:
 
-Execute : 
+Execute :
 
 ollama --version
 
 
-Step 2: Download and Run the LLM Model
--------        
-        Run the following command in PowerShell/Command Prompt:
-        
-Execute : 
+Step 2: Download the LLM Model (one time only)
+-------
+Execute :
 
-ollama pull llama3.2        
-
+ollama pull llama3.2
 
 Verify the model:
 
-Execute : 
+Execute :
 
 ollama list
 
-Step 3: Prepare the Project Folder
+
+Step 3: Install Python, Node.js and Git
 -------
-        Create a new folder on your desktop or anywhere convenient, e.g.:textD:\SemantiVenue-AI
-        Inside this folder, create the following structure:
-        
-        SemantiVenue-AI/
-        ├── .env
+        Python 3.11   : https://www.python.org/downloads/   (tick "Add python.exe to PATH")
+        Node.js 20 LTS or newer (20.19+) : https://nodejs.org
+        Git           : https://git-scm.com/download/win
+
+Verify:
+
+Execute :
+
+py -3.11 --version
+node --version
+npm --version
+git --version
+
+
+Step 4: Create the MongoDB Atlas Database
+-------
+        Sign in at https://cloud.mongodb.com and create a free cluster.
+        Database Access  -> create a database user (username + password).
+        Network Access   -> Add IP Address -> Add Current IP Address -> Confirm.
+        Connect -> Drivers -> copy the connection string (mongodb+srv://...).
+
+        Note: if your internet IP changes, add the new IP again in Network Access.
+
+
+Step 5: Get the Project
+-------
+Execute :
+
+cd %USERPROFILE%\Desktop
+git clone https://github.com/skch926/semantivenue-fullstack.git
+cd semantivenue-fullstack
+
+        Project structure:
+
+        semantivenue-fullstack/
+        ├── .env                    (AI settings - Step 6)
         ├── requirements.txt
         ├── build_vector_db.py
         ├── data/
         │   └── conferences.json
-        ├── src/
-        │   ├── __init__.py
-        │   ├── paper_processor.py
-        │   ├── retriever.py
-        │   ├── reranker.py
-        │   ├── evaluator.py
-        │   ├── graph.py
-        │   ├── pipeline.py
-        │   └── evaluation_metrics.py
-        └── app/
-            └── streamlit_app.py
-            
-Step 4:
-------- 
-        Create .env File
-        Create a file named .env in the root folder with this content:
+        ├── src/                    (AI pipeline: parse, retrieve, rerank, LLM)
+        ├── ai_service/             (FastAPI - port 8000)
+        ├── server/                 (Node.js + Express + MongoDB - port 5000)
+        └── client/                 (React - port 5173)
+
+
+Step 6: Create the .env Files
+-------
+        (a) Root .env  - create a file named .env in the project folder with this content:
         ==============================================================
-        
+
         OLLAMA_MODEL=llama3.2
         OLLAMA_TEMPERATURE=0.3
         OLLAMA_BASE_URL=http://localhost:11434
@@ -63,43 +93,128 @@ Step 4:
         CHROMA_COLLECTION_NAME=conferences
 
         RERANKER_MODEL=cross-encoder/ms-marco-MiniLM-L-6-v2
-        
-        RETRIEVAL_TOP_K=15
+
+        RETRIEVAL_TOP_K=20
         FINAL_TOP_N=5
         RETRIEVAL_WEIGHT=0.4
         RERANK_WEIGHT=0.6
-        
+
         LOG_LEVEL=INFO
         HF_HUB_DISABLE_SYMLINKS_WARNING=1
-        ANONYMIZED_TELEMETRY=False  
-        
-Step 5: 
+        ANONYMIZED_TELEMETRY=False
+
+        (b) Server and client .env - copy the examples:
+
+Execute :
+
+copy server\.env.example server\.env
+copy client\.env.example client\.env
+
+        Open server\.env in Notepad and fill in:
+          JWT_SECRET       = a long random text (generate one with the command below)
+          MONGODB_URI      = your Atlas connection string, database name semantivenue_test
+          MONGODB_TEST_URI = same string but database name semantivenue_test_runner (only for tests)
+          AI_SERVICE_TIMEOUT_MS=2400000   (40 minutes - analysis is slow on CPU)
+
+Execute :
+
+node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"
+
+        Never share or upload the .env files.
+
+
+Step 7: Install Python Dependencies (one time only)
 -------
-        Install Python Dependencies
+Execute :
 
-Execute:          
+cd %USERPROFILE%\Desktop\semantivenue-fullstack
+py -3.11 -m venv .venv
+.venv\Scripts\activate
+pip install -r ai_service\requirements.txt
 
-cd D:\SemantiVenue-AI
 
-pip install -r requirements.txt
-        
-        
-Step 6: 
--------        
-         Build the Vector Database 
-         
-Execute: 
-
-python build_vector_db.py       
-
-Step 7:
+Step 8: Build the Vector Database (FIRST TIME ONLY)
 -------
-          Run the Application
-          Run the Streamlit app:
-          
-Execute : 
+        WARNING: this deletes and rebuilds the chroma_db folder.
+        Run it only once, or when data\conferences.json changes.
 
-streamlit run app/streamlit_app.py
+Execute :
+
+.venv\Scripts\activate
+python build_vector_db.py
+
+
+Step 9: Install Node.js Dependencies (one time only)
+-------
+Execute :
+
+cd %USERPROFILE%\Desktop\semantivenue-fullstack\server
+npm install
+
+cd %USERPROFILE%\Desktop\semantivenue-fullstack\client
+npm install
+
+
+Step 10: Run the Application (every time)
+-------
+        Ollama normally starts automatically with Windows (llama icon in the taskbar).
+        Check it is running (if not, open "Ollama" from the Start menu):
+
+Execute :
+
+curl http://localhost:11434/api/tags
+
+        Open THREE separate Command Prompt windows and keep all of them open.
+
+        Window 1 - AI service (FastAPI):
+
+Execute :
+
+cd %USERPROFILE%\Desktop\semantivenue-fullstack\ai_service
+..\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
+
+        Window 2 - Backend (Express):
+
+Execute :
+
+cd %USERPROFILE%\Desktop\semantivenue-fullstack\server
+npm run dev
+
+        Wait for: SemantiVenue API listening on port 5000
+
+        Window 3 - Frontend (React):
+
+Execute :
+
+cd %USERPROFILE%\Desktop\semantivenue-fullstack\client
+npm run dev
+
+        Open the browser at:  http://localhost:5173
+        Register an account, log in, then analyze a PDF or an arXiv ID.
+
+        Note: one analysis can take 25-35 minutes on a slow CPU. Keep all windows open
+        and do not edit project files while it runs.
+
+        To stop: press Ctrl + C in each window.
+
+
+Step 11: Run the Tests (optional)
+-------
+Execute :
+
+cd %USERPROFILE%\Desktop\semantivenue-fullstack\server
+npm test
+
+cd %USERPROFILE%\Desktop\semantivenue-fullstack
+.venv\Scripts\python.exe -m unittest discover -s ai_service/tests -v
+
+
+Forgot your password? (optional)
+-------
+Execute :
+
+cd %USERPROFILE%\Desktop\semantivenue-fullstack\server
+node scripts/reset-password.js
 
 
 
@@ -120,5 +235,5 @@ Reinforcement Learning,2410.02524,"NeurIPS, ICML, CoRL"
 NLP,2309.16609,"ACL, EMNLP, NAACL"
 General AI,2401.08234,"AAAI, IJCAI"
 
-'''                                   
+'''
 =======================================================================
