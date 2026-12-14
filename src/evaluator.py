@@ -32,12 +32,28 @@ Rank the top 3 most suitable conferences. For each:
 Keep the response professional, concise, and actionable.
 """)
 
+def format_conference(doc: str, score: float) -> str:
+    """Turn a stored conference document into one prompt entry.
+
+    Documents look like "Conference: NAME\\nScope: ...\\nTopics: ..." (see
+    build_vector_db.py). The entry shows the name with its score, followed by
+    the remaining lines, so each conference appears exactly once.
+    """
+    lines = str(doc).strip().splitlines()
+    first = lines[0] if lines else ""
+    if first.startswith("Conference:"):
+        name = first[len("Conference:"):].strip()
+        details = lines[1:]
+    else:
+        name, details = first, lines[1:]
+    header = f"{name or 'Unnamed conference'} (score: {float(score):.3f})"
+    return "\n".join([header, *details])
+
 def evaluate_with_llm(title: str, abstract: str, conferences: list, scores: list) -> str:
     logger.info("Running LLM evaluation...")
     
-    conf_list = "\n".join(
-        [f"{name} (score: {score:.3f})\nDescription: {desc}" 
-         for name, desc, score in zip(conferences, conferences, scores)]
+    conf_list = "\n\n".join(
+        format_conference(doc, score) for doc, score in zip(conferences, scores)
     )
     
     chain = prompt_template | llm
