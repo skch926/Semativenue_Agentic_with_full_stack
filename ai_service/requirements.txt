@@ -1,0 +1,2 @@
+# Reuse the repository's existing pinned AI/runtime dependencies during migration.
+-r ../requirements.txt

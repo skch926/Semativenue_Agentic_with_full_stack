@@ -1,4 +1,5 @@
 # Virtual environments
+.venv/
 semantic311/
 semanticenv/
 venv/
