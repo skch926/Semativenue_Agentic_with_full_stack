@@ -120,13 +120,43 @@ npm test
 .venv\Scripts\python.exe -m unittest discover -s ai_service/tests -v
 ```
 
-## Notes and limitations
+## Strengths
 
-- **Speed:** the LLM runs locally on the CPU. On low-end hardware one analysis can take
-  25–35 minutes (the retrieval and reranking steps take about 2 minutes). A machine with
-  a modern CPU or a GPU is much faster.
-- **Scores** are model ranking scores from 0 to 1, not acceptance probabilities.
-- **Metrics:** the NDCG and MRR values shown with an analysis are computed from the
-  system's own scores, not from labelled ground truth, so they are not accuracy
-  measurements.
-- `app/streamlit_app.py` is the original Streamlit prototype and is no longer the main interface.
+- **Private and free to run:** the whole AI pipeline (embeddings, reranking and the LLM)
+  runs locally through Ollama. Papers never leave the machine, and no paid API is needed.
+- **Two-stage ranking:** fast semantic retrieval narrows 27 conferences to 20 candidates,
+  then a cross-encoder re-reads each paper–conference pair, and both signals are combined
+  on a common 0–1 scale.
+- **Explainable results:** every recommendation comes with an LLM explanation of the fit,
+  strengths, risks and suggested improvements, not just a score.
+- **Clean, layered architecture:** React, Express, FastAPI and the LangGraph pipeline are
+  separate services with clear interfaces, so each can be developed, tested and replaced
+  on its own. The web layer wraps the original pipeline without rewriting it.
+- **Security built in:** bcrypt password hashing, JWT sessions that are invalidated on
+  password change, input validation, rate limiting, PDF signature checks, Helmet headers
+  and per-user ownership checks on every record.
+- **Tested and resilient:** Express integration tests run against an isolated test
+  database, FastAPI and reranker unit tests run in seconds, and analyses interrupted by a
+  server restart are recovered automatically instead of staying "processing" forever.
+
+## Scope for improvement
+
+- **Speed:** the local LLM runs on the CPU, so one analysis can take 25–35 minutes on
+  low-end hardware (retrieval and reranking take about 2 minutes). A GPU, a smaller
+  model or a hosted LLM would bring this down to seconds or a few minutes.
+- **Background jobs:** running each analysis as a background job, with progress shown in
+  the browser, would let users close the page and come back to the result.
+- **Real evaluation:** the NDCG and MRR values shown today are computed from the system's
+  own scores, not from labelled data, so they are not accuracy measurements. A benchmark
+  of papers with known venues (Hit@5, MRR) would measure true accuracy.
+- **Larger and richer data:** the knowledge base covers 27 conferences. Adding more venues,
+  journals, deadlines and acceptance rates would widen its usefulness.
+- **Domain-tuned reranking:** the cross-encoder is trained on web search data; a model
+  fine-tuned on paper–venue pairs would rank more precisely.
+- **Prompt refinement:** passing each conference's name and description separately to
+  the LLM would give sharper and shorter explanations.
+- **Deployment:** Docker images and a cloud deployment guide would make the project
+  easier to run anywhere.
+
+Scores are ranking scores from 0 to 1, not acceptance probabilities.
+`app/streamlit_app.py` is the original Streamlit prototype and is no longer the main interface.
