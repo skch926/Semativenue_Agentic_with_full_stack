@@ -60,7 +60,12 @@ def evaluate_ranking_performance(
         "avg_fusion_score": round(np.mean(ranked_scores), 4),
         "normalized_top_1": round(normalized_scores[0], 4),
         "num_ranked": len(ranked_conferences),
-        "agentic_rag_note": "Agentic RAG (re-ranking + LLM) typically improves NDCG@5 by +20% to +60% over basic RAG"
+        # Kept under the same key for the Streamlit prototype. NDCG and MRR above are
+        # computed from the system's own scores (no ground-truth labels), so they are
+        # always high by construction and are not accuracy measurements.
+        "agentic_rag_note": ("NDCG and MRR here are computed from the model's own scores, "
+                             "not from known correct venues, so they are not accuracy "
+                             "measurements. Measured accuracy is in evaluation/results.md.")
     }
 
     logger.info(f"NDCG@5: {ndcg5} | MRR: {mrr} | Top-1 Raw: {ranked_scores[0]:.4f} | Normalized: {normalized_scores[0]:.4f}")

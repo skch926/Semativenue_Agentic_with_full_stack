@@ -19,6 +19,30 @@ function Score({ value }) {
   );
 }
 
+// Only metrics that honestly describe this ranking are shown. The pipeline also
+// returns NDCG/MRR, but those are computed from the model's own scores (no
+// known correct venue), so they are always high and are not accuracy measures.
+const SUMMARY_METRICS = [
+  { key: "top_1_score", label: "Top match score", digits: 3 },
+  { key: "avg_fusion_score", label: "Average top-5 score", digits: 3 },
+  { key: "num_ranked", label: "Venues ranked", digits: 0 },
+];
+
+function RankingSummary({ metrics }) {
+  if (!metrics || typeof metrics !== "object") return null;
+  const items = SUMMARY_METRICS.filter(({ key }) => typeof metrics[key] === "number" && Number.isFinite(metrics[key]));
+  if (!items.length) return null;
+  return (
+    <section className="metrics-row">
+      <div className="eyebrow">RANKING SUMMARY</div>
+      <div className="metrics-grid">
+        {items.map(({ key, label, digits }) => <div className="metric-pill" key={key}><span>{label}</span><strong>{metrics[key].toFixed(digits)}</strong></div>)}
+      </div>
+      <p className="metrics-note">Scores compare venues for this paper only; they are not acceptance chances or accuracy. On a benchmark of 43 published papers, the true venue was in the top 5 for 60% of them.</p>
+    </section>
+  );
+}
+
 function VenueCard({ venue, index, saved, onSavedChange }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -59,7 +83,7 @@ export default function AnalysisResult({ analysis, savedIds = [], onSavedChange 
       <div className="section-title-row"><div><div className="eyebrow">ANALYSIS OUTPUT</div><h2>Venue recommendations</h2></div><span className="result-count"><Award size={15} />{ranked.length} ranked</span></div>
       {ranked.length ? <div className="venue-list">{ranked.map((venue, index) => <VenueCard key={venue._id || `${venue.name}-${index}`} venue={venue} index={index} saved={savedSet.has(String(venue._id))} onSavedChange={onSavedChange} />)}</div> : <div className="empty-inline">No ranked venues were returned for this analysis.</div>}
       {analysis.explanation ? <section className="explanation-card"><div className="explanation-icon"><FileText size={17} /></div><div><div className="eyebrow">MODEL EXPLANATION</div><p>{analysis.explanation}</p></div></section> : null}
-      {analysis.metrics && Object.keys(analysis.metrics).length ? <section className="metrics-row"><div className="eyebrow">RANKING METRICS</div><div className="metrics-grid">{Object.entries(analysis.metrics).map(([name, value]) => <div className="metric-pill" key={name}><span>{name}</span><strong>{typeof value === "number" ? value.toFixed(3) : typeof value === "object" ? JSON.stringify(value) : String(value)}</strong></div>)}</div></section> : null}
+      <RankingSummary metrics={analysis.metrics} />
     </div>
   );
 }

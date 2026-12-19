@@ -79,10 +79,8 @@ def compute_retrieval_metrics(ranked_scores: list):
         "top_3_avg_score": float(np.mean(ranked_scores[:3])),
         "avg_fusion_score": float(np.mean(ranked_scores)),
         
-        # Notes on typical improvements (based on literature & common RAG benchmarks)
-        "ndcg_note": "Agentic RAG typically improves NDCG@5 by +20% to +60% compared to basic RAG",
-        "mrr_note": "Agentic RAG typically improves MRR by +25% to +55% vs traditional retrieval",
-        "observation": "Cross-encoder re-ranking + LLM evaluation significantly boosts ranking quality"
+        "note": ("Scores describe this ranking only, not accuracy. Measured accuracy "
+                 "against known venues is in evaluation/results.md.")
     }
 
     logger.info(f"Top-1 Score: {metrics['top_1_score']:.4f} | Avg Score: {metrics['avg_fusion_score']:.4f}")

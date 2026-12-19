@@ -1,0 +1,46 @@
+arxiv_id,title_keyword,venue,year
+1512.03385,Deep Residual Learning,CVPR,2016
+1506.02640,You Only Look Once,CVPR,2016
+1608.06993,Densely Connected Convolutional,CVPR,2017
+1611.07004,Image-to-Image Translation,CVPR,2017
+1703.06870,Mask R-CNN,ICCV,2017
+1703.10593,Unpaired Image-to-Image Translation,ICCV,2017
+1708.02002,Focal Loss,ICCV,2017
+1603.08155,Perceptual Losses,ECCV,2016
+1512.02325,SSD,ECCV,2016
+2003.08934,NeRF,ECCV,2020
+1412.6980,Adam,ICLR,2015
+1312.6114,Auto-Encoding Variational Bayes,ICLR,2014
+1609.02907,Graph Convolutional Networks,ICLR,2017
+1710.10903,Graph Attention Networks,ICLR,2018
+2010.11929,An Image is Worth 16x16 Words,ICLR,2021
+1706.03762,Attention Is All You Need,NeurIPS,2017
+1406.2661,Generative Adversarial,NeurIPS,2014
+2006.11239,Denoising Diffusion Probabilistic,NeurIPS,2020
+1502.03167,Batch Normalization,ICML,2015
+2002.05709,Contrastive Learning of Visual Representations,ICML,2020
+2103.00020,Transferable Visual Models,ICML,2021
+1810.04805,BERT,NAACL,2019
+1802.05365,Deep contextualized word representations,NAACL,2018
+1908.10084,Sentence-BERT,EMNLP,2019
+2004.04906,Dense Passage Retrieval,EMNLP,2020
+1408.5882,Convolutional Neural Networks for Sentence Classification,EMNLP,2014
+1508.04025,Effective Approaches to Attention-based Neural Machine Translation,EMNLP,2015
+1910.13461,BART,ACL,2020
+1508.07909,Neural Machine Translation of Rare Words,ACL,2016
+1806.10293,QT-Opt,CoRL,2018
+1703.06907,Domain Randomization,IROS,2017
+1610.00633,Robotic Manipulation,ICRA,2017
+1403.6652,DeepWalk,KDD,2014
+1607.00653,node2vec,KDD,2016
+1603.02754,XGBoost,KDD,2016
+2004.12832,ColBERT,SIGIR,2020
+2002.02126,LightGCN,SIGIR,2020
+1712.05884,Natural TTS Synthesis,ICASSP,2018
+1508.01211,"Listen, Attend and Spell",ICASSP,2016
+1904.08779,SpecAugment,INTERSPEECH,2019
+2005.08100,Conformer,INTERSPEECH,2020
+1509.06461,Double Q-learning,AAAI,2016
+1710.02298,Rainbow,AAAI,2018
+1401.0118,Black Box Variational Inference,AISTATS,2014
+1803.05407,Averaging Weights Leads to Wider Optima,UAI,2018

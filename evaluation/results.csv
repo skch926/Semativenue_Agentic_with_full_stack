@@ -1,0 +1,173 @@
+arxiv_id,title,venue,field,method,rank,top5,field_top1,field_prec5,in_candidates
+1512.03385,Deep Residual Learning for Image Recognition,CVPR,Computer Vision,retrieval only,3,ICLR | BMVC | CVPR | WACV | ICCV,0,0.8,1
+1512.03385,Deep Residual Learning for Image Recognition,CVPR,Computer Vision,cross-encoder,6,NeurIPS | ICLR | ICML | BMVC | CoRL,0,0.2,1
+1512.03385,Deep Residual Learning for Image Recognition,CVPR,Computer Vision,previous formula,9,NeurIPS | ICLR | ICML | CoRL | AISTATS,0,0.0,1
+1512.03385,Deep Residual Learning for Image Recognition,CVPR,Computer Vision,current formula,4,ICLR | NeurIPS | BMVC | CVPR | ICCV,0,0.6,1
+1506.02640,"You Only Look Once: Unified, Real-Time Object Detection",CVPR,Computer Vision,retrieval only,3,BMVC | WACV | CVPR | ICCV | ECCV,1,1.0,1
+1506.02640,"You Only Look Once: Unified, Real-Time Object Detection",CVPR,Computer Vision,cross-encoder,12,BMVC | ICCV | NAACL | KDD | EMNLP,1,0.4,1
+1506.02640,"You Only Look Once: Unified, Real-Time Object Detection",CVPR,Computer Vision,previous formula,15,NAACL | KDD | ICCV | BMVC | EMNLP,0,0.4,1
+1506.02640,"You Only Look Once: Unified, Real-Time Object Detection",CVPR,Computer Vision,current formula,7,BMVC | ICCV | WACV | KDD | NAACL,1,0.6,1
+1608.06993,Densely Connected Convolutional Networks,CVPR,Computer Vision,retrieval only,6,ICLR | BMVC | WACV | ECCV | ICCV,0,0.8,1
+1608.06993,Densely Connected Convolutional Networks,CVPR,Computer Vision,cross-encoder,19,SIGIR | ACL Findings | NAACL | KDD | COLING,0,0.0,1
+1608.06993,Densely Connected Convolutional Networks,CVPR,Computer Vision,previous formula,19,SIGIR | ACL Findings | NAACL | KDD | COLING,0,0.0,1
+1608.06993,Densely Connected Convolutional Networks,CVPR,Computer Vision,current formula,13,ICLR | BMVC | ACL Findings | SIGIR | ECCV,0,0.4,1
+1611.07004,Image-to-Image Translation with Conditional Adversarial Networks,CVPR,Computer Vision,retrieval only,5,BMVC | WACV | ICLR | ICCV | CVPR,1,0.8,1
+1611.07004,Image-to-Image Translation with Conditional Adversarial Networks,CVPR,Computer Vision,cross-encoder,8,ACL | UAI | COLING | NAACL | KDD,0,0.0,1
+1611.07004,Image-to-Image Translation with Conditional Adversarial Networks,CVPR,Computer Vision,previous formula,10,ACL | COLING | UAI | KDD | NAACL,0,0.0,1
+1611.07004,Image-to-Image Translation with Conditional Adversarial Networks,CVPR,Computer Vision,current formula,3,BMVC | ICLR | CVPR | UAI | EMNLP,1,0.4,1
+1703.06870,Mask R-CNN,ICCV,Computer Vision,retrieval only,4,BMVC | WACV | CVPR | ICCV | ECCV,1,1.0,1
+1703.06870,Mask R-CNN,ICCV,Computer Vision,cross-encoder,2,ACL | ICCV | KDD | BMVC | EMNLP,0,0.4,1
+1703.06870,Mask R-CNN,ICCV,Computer Vision,previous formula,7,ACL | KDD | AISTATS | EMNLP | NeurIPS Workshops,0,0.0,1
+1703.06870,Mask R-CNN,ICCV,Computer Vision,current formula,2,BMVC | ICCV | CVPR | WACV | ECCV,1,1.0,1
+1703.10593,Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks,ICCV,Computer Vision,retrieval only,3,BMVC | WACV | ICCV | ICLR | CVPR,1,0.8,1
+1703.10593,Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks,ICCV,Computer Vision,cross-encoder,1,ICCV | CVPR | ECCV Workshops | BMVC | ECCV,1,1.0,1
+1703.10593,Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks,ICCV,Computer Vision,previous formula,1,ICCV | ECCV Workshops | CVPR | BMVC | ACL Findings,1,0.8,1
+1703.10593,Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks,ICCV,Computer Vision,current formula,1,ICCV | BMVC | CVPR | ECCV | WACV,1,1.0,1
+1708.02002,Focal Loss for Dense Object Detection,ICCV,Computer Vision,retrieval only,6,BMVC | ICLR | CVPR | WACV | ECCV,1,0.8,1
+1708.02002,Focal Loss for Dense Object Detection,ICCV,Computer Vision,cross-encoder,10,SIGIR | ACL Findings | ACL | AISTATS | EMNLP,0,0.0,1
+1708.02002,Focal Loss for Dense Object Detection,ICCV,Computer Vision,previous formula,12,SIGIR | ACL Findings | ACL | AISTATS | EMNLP,0,0.0,1
+1708.02002,Focal Loss for Dense Object Detection,ICCV,Computer Vision,current formula,9,BMVC | ACL Findings | SIGIR | ECCV | CVPR,1,0.6,1
+1603.08155,Perceptual Losses for Real-Time Style Transfer and Super-Resolution,ECCV,Computer Vision,retrieval only,4,BMVC | WACV | CVPR | ECCV | ICCV,1,1.0,1
+1603.08155,Perceptual Losses for Real-Time Style Transfer and Super-Resolution,ECCV,Computer Vision,cross-encoder,3,NeurIPS Workshops | UAI | ECCV | BMVC | EMNLP,0,0.4,1
+1603.08155,Perceptual Losses for Real-Time Style Transfer and Super-Resolution,ECCV,Computer Vision,previous formula,8,NeurIPS Workshops | UAI | SIGIR | AISTATS | EMNLP,0,0.0,1
+1603.08155,Perceptual Losses for Real-Time Style Transfer and Super-Resolution,ECCV,Computer Vision,current formula,2,BMVC | ECCV | WACV | CVPR | EMNLP,1,0.8,1
+1512.02325,SSD: Single Shot MultiBox Detector,ECCV,Computer Vision,retrieval only,5,BMVC | CVPR | WACV | ICCV | ECCV,1,1.0,1
+1512.02325,SSD: Single Shot MultiBox Detector,ECCV,Computer Vision,cross-encoder,17,EMNLP | ICLR | NeurIPS | CVPR | BMVC,0,0.4,1
+1512.02325,SSD: Single Shot MultiBox Detector,ECCV,Computer Vision,previous formula,17,EMNLP | ICLR | NeurIPS | CVPR | AISTATS,0,0.2,1
+1512.02325,SSD: Single Shot MultiBox Detector,ECCV,Computer Vision,current formula,8,CVPR | ICLR | BMVC | EMNLP | NeurIPS,1,0.4,1
+2003.08934,NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis,ECCV,Computer Vision,retrieval only,5,WACV | BMVC | CVPR | ICCV | ECCV,1,1.0,1
+2003.08934,NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis,ECCV,Computer Vision,cross-encoder,11,NeurIPS Workshops | NeurIPS | ICLR | COLING | EMNLP,0,0.0,1
+2003.08934,NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis,ECCV,Computer Vision,previous formula,11,NeurIPS Workshops | COLING | EMNLP | NeurIPS | ACL Findings,0,0.0,1
+2003.08934,NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis,ECCV,Computer Vision,current formula,6,NeurIPS | ICLR | BMVC | WACV | NeurIPS Workshops,0,0.4,1
+1412.6980,Adam: A Method for Stochastic Optimization,ICLR,Machine Learning,retrieval only,1,ICLR | CoRL | UAI | AISTATS | BMVC,1,0.4,1
+1412.6980,Adam: A Method for Stochastic Optimization,ICLR,Machine Learning,cross-encoder,14,WACV | ICCV | ECCV | CoRL | ACL Findings,0,0.0,1
+1412.6980,Adam: A Method for Stochastic Optimization,ICLR,Machine Learning,previous formula,15,WACV | ICCV | ECCV | ACL Findings | CoRL,0,0.0,1
+1412.6980,Adam: A Method for Stochastic Optimization,ICLR,Machine Learning,current formula,5,CoRL | WACV | BMVC | UAI | ICLR,0,0.2,1
+1312.6114,Auto-Encoding Variational Bayes,ICLR,Machine Learning,retrieval only,2,UAI | ICLR | BMVC | WACV | AISTATS,0,0.4,1
+1312.6114,Auto-Encoding Variational Bayes,ICLR,Machine Learning,cross-encoder,3,ICML | MLSys | ICLR | CoRL | NeurIPS,1,0.6,1
+1312.6114,Auto-Encoding Variational Bayes,ICLR,Machine Learning,previous formula,3,ICML | MLSys | ICLR | CoRL | NeurIPS,1,0.6,1
+1312.6114,Auto-Encoding Variational Bayes,ICLR,Machine Learning,current formula,1,ICLR | ICML | MLSys | CoRL | UAI,1,0.4,1
+1609.02907,Semi-Supervised Classification with Graph Convolutional Networks,ICLR,Machine Learning,retrieval only,1,ICLR | KDD | EMNLP | WACV | BMVC,1,0.2,1
+1609.02907,Semi-Supervised Classification with Graph Convolutional Networks,ICLR,Machine Learning,cross-encoder,1,ICLR | AISTATS | NeurIPS | ICML | MLSys,1,0.8,1
+1609.02907,Semi-Supervised Classification with Graph Convolutional Networks,ICLR,Machine Learning,previous formula,1,ICLR | AISTATS | NeurIPS | ICML | MLSys,1,0.8,1
+1609.02907,Semi-Supervised Classification with Graph Convolutional Networks,ICLR,Machine Learning,current formula,1,ICLR | EMNLP | KDD | AISTATS | MLSys,1,0.4,1
+1710.10903,Graph Attention Networks,ICLR,Machine Learning,retrieval only,1,ICLR | EMNLP | KDD | COLING | NAACL,1,0.2,1
+1710.10903,Graph Attention Networks,ICLR,Machine Learning,cross-encoder,1,ICLR | UAI | NeurIPS | KDD | ECCV,1,0.4,1
+1710.10903,Graph Attention Networks,ICLR,Machine Learning,previous formula,4,UAI | NeurIPS | ECCV | ICLR | MLSys,0,0.4,1
+1710.10903,Graph Attention Networks,ICLR,Machine Learning,current formula,1,ICLR | KDD | NeurIPS | COLING | UAI,1,0.4,1
+2010.11929,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,ICLR,Machine Learning,retrieval only,4,BMVC | CVPR | WACV | ICLR | ECCV,0,0.2,1
+2010.11929,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,ICLR,Machine Learning,cross-encoder,19,EMNLP | NAACL | CVPR | ACL | ICRA,0,0.0,1
+2010.11929,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,ICLR,Machine Learning,previous formula,19,EMNLP | NAACL | CVPR | ACL | ICRA,0,0.0,1
+2010.11929,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,ICLR,Machine Learning,current formula,11,CVPR | BMVC | NAACL | EMNLP | ICCV,0,0.0,1
+1706.03762,Attention Is All You Need,NeurIPS,Machine Learning,retrieval only,8,EMNLP | ICLR | NAACL | COLING | ACL,0,0.2,1
+1706.03762,Attention Is All You Need,NeurIPS,Machine Learning,cross-encoder,2,ICLR | NeurIPS | COLING | ACL Findings | NAACL,1,0.4,1
+1706.03762,Attention Is All You Need,NeurIPS,Machine Learning,previous formula,1,NeurIPS | ICCV | SIGIR | ICLR | ACL Findings,1,0.4,1
+1706.03762,Attention Is All You Need,NeurIPS,Machine Learning,current formula,5,ICLR | EMNLP | NAACL | COLING | NeurIPS,1,0.4,1
+1406.2661,Generative Adversarial Networks,NeurIPS,Machine Learning,retrieval only,10,UAI | CoRL | ICLR | BMVC | AISTATS,0,0.4,1
+1406.2661,Generative Adversarial Networks,NeurIPS,Machine Learning,cross-encoder,15,KDD | NAACL | EMNLP | COLING | AISTATS,0,0.2,1
+1406.2661,Generative Adversarial Networks,NeurIPS,Machine Learning,previous formula,16,KDD | NAACL | EMNLP | COLING | AISTATS,0,0.2,1
+1406.2661,Generative Adversarial Networks,NeurIPS,Machine Learning,current formula,12,KDD | EMNLP | UAI | ICLR | AISTATS,0,0.4,1
+2006.11239,Denoising Diffusion Probabilistic Models,NeurIPS,Machine Learning,retrieval only,10,ICLR | UAI | BMVC | WACV | CVPR,1,0.2,1
+2006.11239,Denoising Diffusion Probabilistic Models,NeurIPS,Machine Learning,cross-encoder,19,ACL Findings | UAI | BMVC | AISTATS | EMNLP,0,0.2,1
+2006.11239,Denoising Diffusion Probabilistic Models,NeurIPS,Machine Learning,previous formula,18,ACL Findings | UAI | BMVC | AISTATS | EMNLP,0,0.2,1
+2006.11239,Denoising Diffusion Probabilistic Models,NeurIPS,Machine Learning,current formula,11,UAI | BMVC | ACL Findings | AISTATS | ICLR,0,0.4,1
+1502.03167,Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,ICML,Machine Learning,retrieval only,10,ICLR | BMVC | ICCV | CVPR | WACV,1,0.2,1
+1502.03167,Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,ICML,Machine Learning,cross-encoder,14,ICLR | NeurIPS | EMNLP | UAI | AISTATS,1,0.6,1
+1502.03167,Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,ICML,Machine Learning,previous formula,14,ICLR | NeurIPS | EMNLP | UAI | AISTATS,1,0.6,1
+1502.03167,Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,ICML,Machine Learning,current formula,11,ICLR | NeurIPS | BMVC | ICCV | EMNLP,1,0.4,1
+2002.05709,A Simple Framework for Contrastive Learning of Visual Representations,ICML,Machine Learning,retrieval only,10,ICLR | BMVC | WACV | CVPR | ECCV,1,0.2,1
+2002.05709,A Simple Framework for Contrastive Learning of Visual Representations,ICML,Machine Learning,cross-encoder,8,ICLR | ACL Findings | CVPR | BMVC | NeurIPS,1,0.4,1
+2002.05709,A Simple Framework for Contrastive Learning of Visual Representations,ICML,Machine Learning,previous formula,7,ICLR | ACL Findings | NeurIPS | CVPR | BMVC,1,0.4,1
+2002.05709,A Simple Framework for Contrastive Learning of Visual Representations,ICML,Machine Learning,current formula,11,ICLR | BMVC | CVPR | ICCV | ACL Findings,1,0.2,1
+2103.00020,Learning Transferable Visual Models From Natural Language Supervision,ICML,Machine Learning,retrieval only,13,BMVC | ICLR | WACV | EMNLP | CVPR,0,0.2,1
+2103.00020,Learning Transferable Visual Models From Natural Language Supervision,ICML,Machine Learning,cross-encoder,15,EMNLP | ACL Findings | NAACL | CVPR | ECCV Workshops,0,0.0,1
+2103.00020,Learning Transferable Visual Models From Natural Language Supervision,ICML,Machine Learning,previous formula,15,EMNLP | ACL Findings | NAACL | CVPR | ECCV Workshops,0,0.0,1
+2103.00020,Learning Transferable Visual Models From Natural Language Supervision,ICML,Machine Learning,current formula,15,EMNLP | CVPR | BMVC | ICLR | WACV,0,0.2,1
+1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,NAACL,NLP,retrieval only,3,EMNLP | ICLR | NAACL | COLING | BMVC,1,0.6,1
+1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,NAACL,NLP,cross-encoder,3,ICLR | NeurIPS | NAACL | NeurIPS Workshops | EMNLP,0,0.4,1
+1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,NAACL,NLP,previous formula,3,NeurIPS | ICLR | NAACL | NeurIPS Workshops | CoRL,0,0.2,1
+1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,NAACL,NLP,current formula,3,ICLR | EMNLP | NAACL | NeurIPS | CoRL,0,0.4,1
+1802.05365,Deep contextualized word representations,NAACL,NLP,retrieval only,4,EMNLP | ICLR | COLING | NAACL | ACL Findings,1,0.8,1
+1802.05365,Deep contextualized word representations,NAACL,NLP,cross-encoder,7,ICLR | NeurIPS | EMNLP | UAI | SIGIR,0,0.2,1
+1802.05365,Deep contextualized word representations,NAACL,NLP,previous formula,7,ICLR | NeurIPS | EMNLP | UAI | SIGIR,0,0.2,1
+1802.05365,Deep contextualized word representations,NAACL,NLP,current formula,4,ICLR | EMNLP | COLING | NAACL | NeurIPS,0,0.6,1
+1908.10084,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,EMNLP,NLP,retrieval only,1,EMNLP | ICLR | NAACL | COLING | ACL Findings,1,0.8,1
+1908.10084,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,EMNLP,NLP,cross-encoder,10,BMVC | ECCV | NeurIPS Workshops | COLING | WACV,0,0.2,1
+1908.10084,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,EMNLP,NLP,previous formula,14,BMVC | ECCV | NeurIPS Workshops | WACV | INTERSPEECH,0,0.0,1
+1908.10084,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,EMNLP,NLP,current formula,1,EMNLP | BMVC | COLING | NAACL | NeurIPS Workshops,1,0.6,1
+2004.04906,Dense Passage Retrieval for Open-Domain Question Answering,EMNLP,NLP,retrieval only,1,EMNLP | ICLR | SIGIR | IJCAI | NAACL,1,0.4,1
+2004.04906,Dense Passage Retrieval for Open-Domain Question Answering,EMNLP,NLP,cross-encoder,2,SIGIR | EMNLP | NAACL | ACL Findings | COLING,0,0.8,1
+2004.04906,Dense Passage Retrieval for Open-Domain Question Answering,EMNLP,NLP,previous formula,2,SIGIR | EMNLP | NAACL | KDD | ACL Findings,0,0.6,1
+2004.04906,Dense Passage Retrieval for Open-Domain Question Answering,EMNLP,NLP,current formula,2,SIGIR | EMNLP | ICLR | NAACL | ACL Findings,0,0.6,1
+1408.5882,Convolutional Neural Networks for Sentence Classification,EMNLP,NLP,retrieval only,1,EMNLP | ICLR | NAACL | ACL Findings | COLING,1,0.8,1
+1408.5882,Convolutional Neural Networks for Sentence Classification,EMNLP,NLP,cross-encoder,4,NeurIPS | ICLR | UAI | EMNLP | COLING,0,0.4,1
+1408.5882,Convolutional Neural Networks for Sentence Classification,EMNLP,NLP,previous formula,6,NeurIPS | ICLR | UAI | AISTATS | ACL,0,0.2,1
+1408.5882,Convolutional Neural Networks for Sentence Classification,EMNLP,NLP,current formula,3,ICLR | NeurIPS | EMNLP | NAACL | COLING,0,0.6,1
+1508.04025,Effective Approaches to Attention-based Neural Machine Translation,EMNLP,NLP,retrieval only,1,EMNLP | ICLR | NAACL | COLING | NeurIPS,1,0.6,1
+1508.04025,Effective Approaches to Attention-based Neural Machine Translation,EMNLP,NLP,cross-encoder,8,NeurIPS | ICLR | ICML | BMVC | NeurIPS Workshops,0,0.0,1
+1508.04025,Effective Approaches to Attention-based Neural Machine Translation,EMNLP,NLP,previous formula,18,NeurIPS | ICML | ICLR | BMVC | NeurIPS Workshops,0,0.0,1
+1508.04025,Effective Approaches to Attention-based Neural Machine Translation,EMNLP,NLP,current formula,3,ICLR | NeurIPS | EMNLP | ICML | NAACL,0,0.4,1
+1910.13461,"BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",ACL,NLP,retrieval only,8,EMNLP | NAACL | COLING | ICLR | BMVC,1,0.6,1
+1910.13461,"BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",ACL,NLP,cross-encoder,2,EMNLP | ACL | ACL Findings | NAACL | NeurIPS,1,0.8,1
+1910.13461,"BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",ACL,NLP,previous formula,2,EMNLP | ACL | ACL Findings | NAACL | NeurIPS,1,0.8,1
+1910.13461,"BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",ACL,NLP,current formula,3,EMNLP | NAACL | ACL | ACL Findings | COLING,1,1.0,1
+1508.07909,Neural Machine Translation of Rare Words with Subword Units,ACL,NLP,retrieval only,9,EMNLP | NAACL | ICLR | COLING | MLSys,1,0.6,1
+1508.07909,Neural Machine Translation of Rare Words with Subword Units,ACL,NLP,cross-encoder,13,ICLR | NeurIPS | MLSys | BMVC | NeurIPS Workshops,0,0.0,1
+1508.07909,Neural Machine Translation of Rare Words with Subword Units,ACL,NLP,previous formula,11,ICLR | NeurIPS | MLSys | BMVC | ICML,0,0.0,1
+1508.07909,Neural Machine Translation of Rare Words with Subword Units,ACL,NLP,current formula,10,ICLR | NeurIPS | EMNLP | MLSys | NAACL,0,0.4,1
+1806.10293,QT-Opt: Scalable Deep Reinforcement Learning for Vision-Based Robotic Manipulation,CoRL,Robotics,retrieval only,1,CoRL | ICLR | NeurIPS | WACV | CVPR,1,0.2,1
+1806.10293,QT-Opt: Scalable Deep Reinforcement Learning for Vision-Based Robotic Manipulation,CoRL,Robotics,cross-encoder,2,NeurIPS | CoRL | ICLR | ECCV | CVPR,0,0.2,1
+1806.10293,QT-Opt: Scalable Deep Reinforcement Learning for Vision-Based Robotic Manipulation,CoRL,Robotics,previous formula,2,NeurIPS | CoRL | ICLR | ECCV | CVPR,0,0.2,1
+1806.10293,QT-Opt: Scalable Deep Reinforcement Learning for Vision-Based Robotic Manipulation,CoRL,Robotics,current formula,1,CoRL | NeurIPS | ICLR | CVPR | ECCV,1,0.2,1
+1703.06907,Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World,IROS,Robotics,retrieval only,12,CoRL | WACV | CVPR | ICLR | BMVC,1,0.2,1
+1703.06907,Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World,IROS,Robotics,cross-encoder,6,NeurIPS | ICRA | CoRL | BMVC | WACV,0,0.4,1
+1703.06907,Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World,IROS,Robotics,previous formula,3,NeurIPS | ICRA | IROS | COLING | CoRL,0,0.6,1
+1703.06907,Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World,IROS,Robotics,current formula,10,NeurIPS | CoRL | WACV | BMVC | ICLR,0,0.2,1
+1610.00633,Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Off-Policy Updates,ICRA,Robotics,retrieval only,9,CoRL | ICLR | NeurIPS | UAI | IROS,1,0.4,1
+1610.00633,Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Off-Policy Updates,ICRA,Robotics,cross-encoder,5,CoRL | IROS | NeurIPS | ICLR | ICRA,1,0.6,1
+1610.00633,Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Off-Policy Updates,ICRA,Robotics,previous formula,5,CoRL | IROS | NeurIPS | ICLR | ICRA,1,0.6,1
+1610.00633,Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Off-Policy Updates,ICRA,Robotics,current formula,5,CoRL | IROS | NeurIPS | ICLR | ICRA,1,0.6,1
+1403.6652,DeepWalk: Online Learning of Social Representations,KDD,Data Mining,retrieval only,3,ICLR | EMNLP | KDD | NAACL | CoRL,0,0.2,1
+1403.6652,DeepWalk: Online Learning of Social Representations,KDD,Data Mining,cross-encoder,18,ICLR | NeurIPS | ICML | CoRL | AISTATS,0,0.0,1
+1403.6652,DeepWalk: Online Learning of Social Representations,KDD,Data Mining,previous formula,19,ICLR | NeurIPS | ICML | CoRL | AISTATS,0,0.0,1
+1403.6652,DeepWalk: Online Learning of Social Representations,KDD,Data Mining,current formula,5,ICLR | EMNLP | NeurIPS | CoRL | KDD,0,0.2,1
+1607.00653,node2vec: Scalable Feature Learning for Networks,KDD,Data Mining,retrieval only,2,ICLR | KDD | CoRL | MLSys | BMVC,0,0.2,1
+1607.00653,node2vec: Scalable Feature Learning for Networks,KDD,Data Mining,cross-encoder,10,NeurIPS | MLSys | CoRL | ICML | UAI,0,0.0,1
+1607.00653,node2vec: Scalable Feature Learning for Networks,KDD,Data Mining,previous formula,14,NeurIPS | SIGIR | MLSys | CoRL | ICML,0,0.0,1
+1607.00653,node2vec: Scalable Feature Learning for Networks,KDD,Data Mining,current formula,4,ICLR | MLSys | CoRL | KDD | NeurIPS,0,0.2,1
+1603.02754,XGBoost: A Scalable Tree Boosting System,KDD,Data Mining,retrieval only,1,KDD | MLSys | AISTATS | UAI | EMNLP,1,0.2,1
+1603.02754,XGBoost: A Scalable Tree Boosting System,KDD,Data Mining,cross-encoder,10,MLSys | ICML | NeurIPS | BMVC | SIGIR,0,0.0,1
+1603.02754,XGBoost: A Scalable Tree Boosting System,KDD,Data Mining,previous formula,10,ICML | MLSys | NeurIPS | BMVC | SIGIR,0,0.0,1
+1603.02754,XGBoost: A Scalable Tree Boosting System,KDD,Data Mining,current formula,3,MLSys | ICML | KDD | NeurIPS | BMVC,0,0.2,1
+1712.05884,Natural TTS Synthesis by Conditioning WaveNet on Mel Spectrogram Predictions,ICASSP,Speech,retrieval only,3,EMNLP | INTERSPEECH | ICASSP | NAACL | ICLR,0,0.4,1
+1712.05884,Natural TTS Synthesis by Conditioning WaveNet on Mel Spectrogram Predictions,ICASSP,Speech,cross-encoder,7,EMNLP | ACL | INTERSPEECH | NAACL | ACL Findings,0,0.2,1
+1712.05884,Natural TTS Synthesis by Conditioning WaveNet on Mel Spectrogram Predictions,ICASSP,Speech,previous formula,9,ACL | EMNLP | INTERSPEECH | NAACL | NeurIPS,0,0.2,1
+1712.05884,Natural TTS Synthesis by Conditioning WaveNet on Mel Spectrogram Predictions,ICASSP,Speech,current formula,5,EMNLP | INTERSPEECH | ACL | NAACL | ICASSP,0,0.4,1
+1508.01211,"Listen, Attend and Spell",ICASSP,Speech,retrieval only,11,EMNLP | NAACL | ICLR | INTERSPEECH | COLING,0,0.2,1
+1508.01211,"Listen, Attend and Spell",ICASSP,Speech,cross-encoder,4,NeurIPS | EMNLP | INTERSPEECH | ICASSP | ICLR,0,0.4,1
+1508.01211,"Listen, Attend and Spell",ICASSP,Speech,previous formula,2,NeurIPS | ICASSP | INTERSPEECH | EMNLP | UAI,0,0.4,1
+1508.01211,"Listen, Attend and Spell",ICASSP,Speech,current formula,6,EMNLP | NeurIPS | ICLR | INTERSPEECH | NAACL,0,0.2,1
+1904.08779,SpecAugment: A Simple Data Augmentation Method for Automatic Speech Recognition,INTERSPEECH,Speech,retrieval only,1,INTERSPEECH | EMNLP | ICASSP | NAACL | BMVC,1,0.4,1
+1904.08779,SpecAugment: A Simple Data Augmentation Method for Automatic Speech Recognition,INTERSPEECH,Speech,cross-encoder,1,INTERSPEECH | ICASSP | CVPR | AISTATS | KDD,1,0.4,1
+1904.08779,SpecAugment: A Simple Data Augmentation Method for Automatic Speech Recognition,INTERSPEECH,Speech,previous formula,1,INTERSPEECH | ICASSP | CVPR | AISTATS | KDD,1,0.4,1
+1904.08779,SpecAugment: A Simple Data Augmentation Method for Automatic Speech Recognition,INTERSPEECH,Speech,current formula,1,INTERSPEECH | ICASSP | EMNLP | NAACL | COLING,1,0.4,1
+2005.08100,Conformer: Convolution-augmented Transformer for Speech Recognition,INTERSPEECH,Speech,retrieval only,4,ICLR | EMNLP | NAACL | INTERSPEECH | ICASSP,0,0.4,1
+2005.08100,Conformer: Convolution-augmented Transformer for Speech Recognition,INTERSPEECH,Speech,cross-encoder,1,INTERSPEECH | ICASSP | SIGIR | EMNLP | COLING,1,0.4,1
+2005.08100,Conformer: Convolution-augmented Transformer for Speech Recognition,INTERSPEECH,Speech,previous formula,1,INTERSPEECH | ICASSP | SIGIR | COLING | EMNLP,1,0.4,1
+2005.08100,Conformer: Convolution-augmented Transformer for Speech Recognition,INTERSPEECH,Speech,current formula,1,INTERSPEECH | ICASSP | EMNLP | ICLR | NAACL,1,0.4,1
+1509.06461,Deep Reinforcement Learning with Double Q-learning,AAAI,AI,retrieval only,8,CoRL | UAI | NeurIPS | ICLR | IJCAI,0,0.4,1
+1509.06461,Deep Reinforcement Learning with Double Q-learning,AAAI,AI,cross-encoder,11,NeurIPS | ICLR | CoRL | ICML | ACL Findings,0,0.0,1
+1509.06461,Deep Reinforcement Learning with Double Q-learning,AAAI,AI,previous formula,12,NeurIPS | ICLR | CoRL | ICML | ACL Findings,0,0.0,1
+1509.06461,Deep Reinforcement Learning with Double Q-learning,AAAI,AI,current formula,9,NeurIPS | CoRL | ICLR | UAI | MLSys,0,0.2,1
+1710.02298,Rainbow: Combining Improvements in Deep Reinforcement Learning,AAAI,AI,retrieval only,7,CoRL | NeurIPS | UAI | ICLR | IJCAI,0,0.4,1
+1710.02298,Rainbow: Combining Improvements in Deep Reinforcement Learning,AAAI,AI,cross-encoder,12,NeurIPS | ICLR | CoRL | ICML | MLSys,0,0.0,1
+1710.02298,Rainbow: Combining Improvements in Deep Reinforcement Learning,AAAI,AI,previous formula,13,NeurIPS | ICLR | CoRL | ICML | MLSys,0,0.0,1
+1710.02298,Rainbow: Combining Improvements in Deep Reinforcement Learning,AAAI,AI,current formula,7,NeurIPS | ICLR | CoRL | UAI | MLSys,0,0.2,1
+1401.0118,Black Box Variational Inference,AISTATS,Machine Learning,retrieval only,4,UAI | BMVC | ICLR | AISTATS | WACV,0,0.4,1
+1401.0118,Black Box Variational Inference,AISTATS,Machine Learning,cross-encoder,6,BMVC | IJCAI | COLING | UAI | ECCV,0,0.0,1
+1401.0118,Black Box Variational Inference,AISTATS,Machine Learning,previous formula,7,BMVC | IJCAI | COLING | ECCV Workshops | ECCV,0,0.0,1
+1401.0118,Black Box Variational Inference,AISTATS,Machine Learning,current formula,3,BMVC | UAI | AISTATS | ECCV | IJCAI,0,0.2,1
+1803.05407,Averaging Weights Leads to Wider Optima and Better Generalization,UAI,AI,retrieval only,12,ICLR | BMVC | WACV | NeurIPS | CVPR,0,0.0,1
+1803.05407,Averaging Weights Leads to Wider Optima and Better Generalization,UAI,AI,cross-encoder,5,NeurIPS | EMNLP | SIGIR | NAACL | UAI,0,0.2,1
+1803.05407,Averaging Weights Leads to Wider Optima and Better Generalization,UAI,AI,previous formula,5,NeurIPS | EMNLP | SIGIR | NAACL | UAI,0,0.2,1
+1803.05407,Averaging Weights Leads to Wider Optima and Better Generalization,UAI,AI,current formula,8,NeurIPS | ICLR | SIGIR | EMNLP | BMVC,0,0.0,1

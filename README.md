@@ -47,6 +47,7 @@ LangGraph pipeline (src/)
 ├── ai_service/           FastAPI wrapper around src/          → ai_service/README.md
 ├── server/               Express + MongoDB API                → server/README.md
 ├── client/               React web application                → client/README.md
+├── evaluation/           ground-truth benchmark (papers with known venues) and results
 └── execution_steps.txt   step-by-step Windows setup guide
 ```
 
@@ -116,9 +117,39 @@ Open <http://localhost:5173>, register, and analyze a PDF or an arXiv ID.
 cd server
 npm test
 
-:: FastAPI and reranker tests
+:: FastAPI, reranker and LLM-prompt tests
 .venv\Scripts\python.exe -m unittest discover -s ai_service/tests -v
 ```
+
+## Evaluation
+
+The ranking is measured against **real publication venues**: 45 well-known arXiv papers
+whose venue is one of the 27 conferences (`evaluation/benchmark_papers.csv`). The LLM is
+not part of this test because it explains the ranking but does not change it.
+
+```bat
+.venv\Scripts\python.exe evaluation\run_benchmark.py
+```
+
+Latest run, 43 papers evaluated (2 could not be downloaded from arXiv):
+
+| Method | Hit@1 | Hit@3 | Hit@5 | MRR@5 | Right field at #1 |
+| --- | --- | --- | --- | --- | --- |
+| Retrieval only (BGE) | 0.23 | 0.42 | 0.63 | 0.35 | 0.63 |
+| Cross-encoder only | 0.12 | 0.30 | 0.40 | 0.22 | 0.28 |
+| Previous fusion formula | 0.12 | 0.28 | 0.35 | 0.20 | 0.23 |
+| **Current fusion formula** | 0.19 | 0.42 | **0.60** | 0.32 | 0.44 |
+
+- *Hit@k*: the paper's real venue is among the top *k* recommendations.
+- *MRR@5*: the average of 1 / rank of the real venue (0 if it is not in the top 5).
+- Fixing the fusion formula raised Hit@5 from **35% to 60%**.
+- Retrieval alone is as strong as the fused ranking, and better at picking the right
+  field first, so the general-purpose cross-encoder does not add accuracy yet.
+- Exact-venue scores are a strict target: many papers would fit NeurIPS, ICML or ICLR
+  equally well. With 43 papers, differences of a few points are within noise.
+
+Full results by field are in [evaluation/results.md](evaluation/results.md). The app
+shows ranking scores, not these accuracy figures, for each individual analysis.
 
 ## Strengths
 
@@ -135,6 +166,8 @@ npm test
 - **Security built in:** bcrypt password hashing, JWT sessions that are invalidated on
   password change, input validation, rate limiting, PDF signature checks, Helmet headers
   and per-user ownership checks on every record.
+- **Measured, not assumed:** ranking quality is checked against a ground-truth benchmark
+  of published papers, so every change to the ranking can be compared with real numbers.
 - **Tested and resilient:** Express integration tests run against an isolated test
   database, FastAPI and reranker unit tests run in seconds, and analyses interrupted by a
   server restart are recovered automatically instead of staying "processing" forever.
@@ -146,15 +179,14 @@ npm test
   model or a hosted LLM would bring this down to seconds or a few minutes.
 - **Background jobs:** running each analysis as a background job, with progress shown in
   the browser, would let users close the page and come back to the result.
-- **Real evaluation:** the NDCG and MRR values shown today are computed from the system's
-  own scores, not from labelled data, so they are not accuracy measurements. A benchmark
-  of papers with known venues (Hit@5, MRR) would measure true accuracy.
+- **Ranking accuracy:** the real venue is in the top 5 for 60% of benchmark papers and
+  ranked first for about 20%. Re-weighting the fusion (tested on a held-out split) and a
+  larger benchmark covering every field are the next steps.
 - **Larger and richer data:** the knowledge base covers 27 conferences. Adding more venues,
   journals, deadlines and acceptance rates would widen its usefulness.
-- **Domain-tuned reranking:** the cross-encoder is trained on web search data; a model
-  fine-tuned on paper–venue pairs would rank more precisely.
-- **Prompt refinement:** passing each conference's name and description separately to
-  the LLM would give sharper and shorter explanations.
+- **Domain-tuned reranking:** the cross-encoder is trained on web search data, and the
+  benchmark shows it does not yet improve accuracy; a model fine-tuned on paper–venue
+  pairs should rank more precisely.
 - **Deployment:** Docker images and a cloud deployment guide would make the project
   easier to run anywhere.
 
