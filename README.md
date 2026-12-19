@@ -63,8 +63,8 @@ and a MongoDB Atlas cluster (your IP added under *Network Access*).
 ```bat
 ollama pull llama3.2
 
-git clone https://github.com/skch926/semantivenue-fullstack.git
-cd semantivenue-fullstack
+git clone https://github.com/skch926/Semativenue_Agentic_with_full_stack.git
+cd Semativenue_Agentic_with_full_stack
 
 py -3.11 -m venv .venv
 .venv\Scripts\activate

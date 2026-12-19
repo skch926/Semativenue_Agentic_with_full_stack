@@ -62,12 +62,12 @@ Step 5: Get the Project
 Execute :
 
 cd %USERPROFILE%\Desktop
-git clone https://github.com/skch926/semantivenue-fullstack.git
-cd semantivenue-fullstack
+git clone https://github.com/skch926/Semativenue_Agentic_with_full_stack.git
+cd Semativenue_Agentic_with_full_stack
 
         Project structure:
 
-        semantivenue-fullstack/
+        Semativenue_Agentic_with_full_stack/
         ├── .env                    (AI settings - Step 6)
         ├── requirements.txt
         ├── build_vector_db.py
@@ -127,7 +127,7 @@ Step 7: Install Python Dependencies (one time only)
 -------
 Execute :
 
-cd %USERPROFILE%\Desktop\semantivenue-fullstack
+cd %USERPROFILE%\Desktop\Semativenue_Agentic_with_full_stack
 py -3.11 -m venv .venv
 .venv\Scripts\activate
 pip install -r ai_service\requirements.txt
@@ -148,10 +148,10 @@ Step 9: Install Node.js Dependencies (one time only)
 -------
 Execute :
 
-cd %USERPROFILE%\Desktop\semantivenue-fullstack\server
+cd %USERPROFILE%\Desktop\Semativenue_Agentic_with_full_stack\server
 npm install
 
-cd %USERPROFILE%\Desktop\semantivenue-fullstack\client
+cd %USERPROFILE%\Desktop\Semativenue_Agentic_with_full_stack\client
 npm install
 
 
@@ -170,14 +170,14 @@ curl http://localhost:11434/api/tags
 
 Execute :
 
-cd %USERPROFILE%\Desktop\semantivenue-fullstack\ai_service
+cd %USERPROFILE%\Desktop\Semativenue_Agentic_with_full_stack\ai_service
 ..\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
 
         Window 2 - Backend (Express):
 
 Execute :
 
-cd %USERPROFILE%\Desktop\semantivenue-fullstack\server
+cd %USERPROFILE%\Desktop\Semativenue_Agentic_with_full_stack\server
 npm run dev
 
         Wait for: SemantiVenue API listening on port 5000
@@ -186,7 +186,7 @@ npm run dev
 
 Execute :
 
-cd %USERPROFILE%\Desktop\semantivenue-fullstack\client
+cd %USERPROFILE%\Desktop\Semativenue_Agentic_with_full_stack\client
 npm run dev
 
         Open the browser at:  http://localhost:5173
@@ -202,10 +202,10 @@ Step 11: Run the Tests (optional)
 -------
 Execute :
 
-cd %USERPROFILE%\Desktop\semantivenue-fullstack\server
+cd %USERPROFILE%\Desktop\Semativenue_Agentic_with_full_stack\server
 npm test
 
-cd %USERPROFILE%\Desktop\semantivenue-fullstack
+cd %USERPROFILE%\Desktop\Semativenue_Agentic_with_full_stack
 .venv\Scripts\python.exe -m unittest discover -s ai_service/tests -v
 
 
@@ -213,7 +213,7 @@ Forgot your password? (optional)
 -------
 Execute :
 
-cd %USERPROFILE%\Desktop\semantivenue-fullstack\server
+cd %USERPROFILE%\Desktop\Semativenue_Agentic_with_full_stack\server
 node scripts/reset-password.js
 
 
